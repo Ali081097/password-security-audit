@@ -1,0 +1,5 @@
+password
+qwerty
+admin
+letmein
+welcome
